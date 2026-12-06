@@ -60,7 +60,6 @@ int main()
 
     printf("\nSecret key for Alice is: %lld\n", ka);
     printf("Secret key for Bob is: %lld\n", kb);
-
     return 0;
 }
 ```
